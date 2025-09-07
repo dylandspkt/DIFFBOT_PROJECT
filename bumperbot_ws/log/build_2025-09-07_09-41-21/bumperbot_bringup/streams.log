@@ -1,0 +1,48 @@
+[1.018s] Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup': PYTHONPATH=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build
+[1.330s] running develop
+[1.595s] Removing /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot-bringup.egg-link (link to .)
+[1.641s] Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup' returned '0': PYTHONPATH=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build
+[1.644s] Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/bumperbot_bringup': PYTHONPATH=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_bringup build --build-base /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build install --record /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/install.log --single-version-externally-managed install_data --force
+[2.091s] running egg_info
+[2.091s] writing ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/PKG-INFO
+[2.092s] writing dependency_links to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/dependency_links.txt
+[2.093s] writing entry points to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/entry_points.txt
+[2.093s] writing requirements to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/requires.txt
+[2.094s] writing top-level names to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/top_level.txt
+[2.096s] reading manifest file '../../build/bumperbot_bringup/bumperbot_bringup.egg-info/SOURCES.txt'
+[2.098s] writing manifest file '../../build/bumperbot_bringup/bumperbot_bringup.egg-info/SOURCES.txt'
+[2.098s] running build
+[2.099s] running build_py
+[2.099s] running install
+[2.099s] running install_lib
+[2.101s] creating /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot_bringup
+[2.101s] copying /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build/lib/bumperbot_bringup/__init__.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot_bringup
+[2.102s] byte-compiling /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot_bringup/__init__.py to __init__.cpython-310.pyc
+[2.102s] running install_data
+[2.102s] copying resource/bumperbot_bringup -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/ament_index/resource_index/packages
+[2.103s] copying package.xml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup
+[2.103s] copying config/mapper_params_online_async.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+[2.103s] copying config/rplidar_c1.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+[2.104s] copying config/twist_mux.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+[2.104s] copying config/joystick.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+[2.104s] copying config/bumperbot_bringup.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+[2.104s] copying launch/rsp.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[2.105s] copying launch/joystick.control.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[2.105s] copying launch/real_robot.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[2.105s] copying launch/lidar_run.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[2.106s] copying launch/hardware_interface.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[2.106s] copying launch/gazebo.sim.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[2.106s] copying launch/slam.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[2.106s] copying rviz2/slam_rviz.rviz -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/rviz2
+[2.107s] copying urdf/bumperbot_gazebo.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+[2.107s] copying urdf/robot.urdf.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+[2.107s] copying urdf/inertial_macros.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+[2.108s] copying urdf/ros2_control.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+[2.108s] copying urdf/rover.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+[2.110s] copying world/my_map -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/world
+[2.110s] copying world/slam_map -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/world
+[2.110s] running install_egg_info
+[2.112s] Copying ../../build/bumperbot_bringup/bumperbot_bringup.egg-info to /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot_bringup-0.0.0-py3.10.egg-info
+[2.116s] running install_scripts
+[2.139s] writing list of installed files to '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/install.log'
+[2.180s] Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/bumperbot_bringup' returned '0': PYTHONPATH=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_bringup build --build-base /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build install --record /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/install.log --single-version-externally-managed install_data --force

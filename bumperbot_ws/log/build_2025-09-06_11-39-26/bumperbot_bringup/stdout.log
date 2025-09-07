@@ -1,0 +1,36 @@
+running develop
+running egg_info
+writing bumperbot_bringup.egg-info/PKG-INFO
+writing dependency_links to bumperbot_bringup.egg-info/dependency_links.txt
+writing entry points to bumperbot_bringup.egg-info/entry_points.txt
+writing requirements to bumperbot_bringup.egg-info/requires.txt
+writing top-level names to bumperbot_bringup.egg-info/top_level.txt
+reading manifest file 'bumperbot_bringup.egg-info/SOURCES.txt'
+writing manifest file 'bumperbot_bringup.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot-bringup.egg-link (link to .)
+
+Installed /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup
+running symlink_data
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/resource/bumperbot_bringup -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/ament_index/resource_index/packages
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/package.xml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/config/mapper_params_online_async.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/config/rplidar_c1.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/config/twist_mux.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/config/joystick.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/config/bumperbot_bringup.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/rsp.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/joystick.control.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/real_robot.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/lidar_run.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/hardware_interface.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/gazebo.sim.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/slam.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/rviz2/slam_rviz.rviz -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/rviz2
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/urdf/bumperbot_gazebo.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/urdf/robot.urdf.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/urdf/inertial_macros.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/urdf/ros2_control.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/urdf/rover.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/world/my_map -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/world
+symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/world/slam_map -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/world

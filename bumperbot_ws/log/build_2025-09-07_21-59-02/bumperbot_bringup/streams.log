@@ -1,0 +1,38 @@
+[1.181s] Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup': PYTHONPATH=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build --no-deps symlink_data --force
+[1.646s] running develop
+[1.933s] running egg_info
+[1.933s] writing bumperbot_bringup.egg-info/PKG-INFO
+[1.933s] writing dependency_links to bumperbot_bringup.egg-info/dependency_links.txt
+[1.933s] writing entry points to bumperbot_bringup.egg-info/entry_points.txt
+[1.933s] writing requirements to bumperbot_bringup.egg-info/requires.txt
+[1.933s] writing top-level names to bumperbot_bringup.egg-info/top_level.txt
+[1.940s] reading manifest file 'bumperbot_bringup.egg-info/SOURCES.txt'
+[1.940s] writing manifest file 'bumperbot_bringup.egg-info/SOURCES.txt'
+[1.945s] running build_ext
+[1.945s] Creating /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot-bringup.egg-link (link to .)
+[1.945s] 
+[1.945s] Installed /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup
+[1.945s] running symlink_data
+[1.945s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/resource/bumperbot_bringup -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/ament_index/resource_index/packages
+[1.950s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/package.xml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/config/mapper_params_online_async.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/config/rplidar_c1.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/config/twist_mux.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/config/joystick.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/config/bumperbot_bringup.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/rsp.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/joystick.control.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/real_robot.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/lidar_run.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/hardware_interface.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/gazebo.sim.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/launch/slam.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+[1.951s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/rviz2/slam_rviz.rviz -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/rviz2
+[1.953s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/urdf/bumperbot_gazebo.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+[1.960s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/urdf/robot.urdf.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+[1.960s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/urdf/inertial_macros.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+[1.960s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/urdf/ros2_control.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+[1.960s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/urdf/rover.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+[1.966s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/world/my_map -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/world
+[1.970s] symbolically linking /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/world/slam_map -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/world
+[2.097s] Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup' returned '0': PYTHONPATH=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build --no-deps symlink_data --force

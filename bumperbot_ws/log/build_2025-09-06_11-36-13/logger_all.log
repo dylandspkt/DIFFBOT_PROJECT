@@ -1,0 +1,290 @@
+[0.485s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.485s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x79131f266710>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x79131f266260>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x79131f266260>>, mixin_verb=('build',))
+[0.950s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.950s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.951s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.951s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.951s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.951s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.951s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_bringup) by extension 'ignore'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_bringup) by extension 'ignore_ament_install'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_bringup) by extensions ['colcon_pkg']
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_bringup) by extension 'colcon_pkg'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_bringup) by extensions ['colcon_meta']
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_bringup) by extension 'colcon_meta'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_bringup) by extensions ['ros']
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_bringup) by extension 'ros'
+[0.978s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bumperbot_bringup' with type 'ros.ament_python' and name 'bumperbot_bringup'
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extensions ['ignore', 'ignore_ament_install']
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extension 'ignore'
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extension 'ignore_ament_install'
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extensions ['colcon_pkg']
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extension 'colcon_pkg'
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extensions ['colcon_meta']
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extension 'colcon_meta'
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extensions ['ros']
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extension 'ros'
+[0.981s] DEBUG:colcon.colcon_core.package_identification:Package 'src/diffdrive_arduino' with type 'ros.ament_cmake' and name 'diffdrive_arduino'
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extension 'ignore'
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extension 'ignore_ament_install'
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extensions ['colcon_pkg']
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extension 'colcon_pkg'
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extensions ['colcon_meta']
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extension 'colcon_meta'
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extensions ['ros']
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extension 'ros'
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extensions ['cmake', 'python']
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extension 'cmake'
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extension 'python'
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extensions ['python_setup_py']
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge) by extension 'python_setup_py'
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extensions ['ignore', 'ignore_ament_install']
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extension 'ignore'
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extension 'ignore_ament_install'
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extensions ['colcon_pkg']
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extension 'colcon_pkg'
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extensions ['colcon_meta']
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extension 'colcon_meta'
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extensions ['ros']
+[0.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extension 'ros'
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extensions ['cmake', 'python']
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extension 'cmake'
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extension 'python'
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extensions ['python_setup_py']
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_arduino_bridge/ROSArduinoBridge) by extension 'python_setup_py'
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extensions ['ignore', 'ignore_ament_install']
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extension 'ignore'
+[0.985s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extension 'ignore_ament_install'
+[0.985s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extensions ['colcon_pkg']
+[0.985s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extension 'colcon_pkg'
+[0.985s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extensions ['colcon_meta']
+[0.985s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extension 'colcon_meta'
+[0.985s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extensions ['ros']
+[0.985s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extension 'ros'
+[0.986s] DEBUG:colcon.colcon_core.package_identification:Package 'src/serial' with type 'ros.ament_cmake' and name 'serial'
+[0.986s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.986s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.986s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.986s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.986s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.052s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.052s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.060s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 453 installed packages in /opt/ros/humble
+[1.063s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_bringup' build argument 'cmake_args' from command line to 'None'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_bringup' build argument 'cmake_target' from command line to 'None'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.138s] DEBUG:colcon.colcon_core.verb:Building package 'bumperbot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup', 'merge_install': False, 'path': '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/bumperbot_bringup', 'symlink_install': False, 'test_result_base': None}
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_args' from command line to 'None'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_target' from command line to 'None'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_clean_cache' from command line to 'False'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_clean_first' from command line to 'False'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_force_configure' from command line to 'False'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'ament_cmake_args' from command line to 'None'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'catkin_cmake_args' from command line to 'None'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.139s] DEBUG:colcon.colcon_core.verb:Building package 'diffdrive_arduino' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/diffdrive_arduino', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino', 'merge_install': False, 'path': '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/diffdrive_arduino', 'symlink_install': False, 'test_result_base': None}
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_args' from command line to 'None'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_target' from command line to 'None'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_clean_cache' from command line to 'False'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_clean_first' from command line to 'False'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_force_configure' from command line to 'False'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'ament_cmake_args' from command line to 'None'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'catkin_cmake_args' from command line to 'None'
+[1.140s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.140s] DEBUG:colcon.colcon_core.verb:Building package 'serial' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial', 'merge_install': False, 'path': '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/serial', 'symlink_install': False, 'test_result_base': None}
+[1.140s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.141s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.141s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/bumperbot_bringup' with build type 'ament_python'
+[1.142s] Level 1:colcon.colcon_core.shell:create_environment_hook('bumperbot_bringup', 'ament_prefix_path')
+[1.155s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.156s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/hook/ament_prefix_path.ps1'
+[1.160s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/hook/ament_prefix_path.dsv'
+[1.163s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/hook/ament_prefix_path.sh'
+[1.166s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.166s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.177s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/diffdrive_arduino' with build type 'ament_cmake'
+[1.178s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/diffdrive_arduino'
+[1.178s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.178s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.513s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/bumperbot_bringup'
+[1.513s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.513s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.521s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/diffdrive_arduino': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/diffdrive_arduino -- -j2 -l2
+[1.744s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/diffdrive_arduino' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/diffdrive_arduino -- -j2 -l2
+[1.757s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/diffdrive_arduino': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/diffdrive_arduino
+[1.795s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(diffdrive_arduino)
+[1.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/diffdrive_arduino' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/diffdrive_arduino
+[1.805s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino' for CMake module files
+[1.805s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino' for CMake config files
+[1.807s] Level 1:colcon.colcon_core.shell:create_environment_hook('diffdrive_arduino', 'cmake_prefix_path')
+[1.807s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.ps1'
+[1.808s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.dsv'
+[1.808s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.sh'
+[1.809s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/lib'
+[1.809s] Level 1:colcon.colcon_core.shell:create_environment_hook('diffdrive_arduino', 'ld_library_path_lib')
+[1.810s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.ps1'
+[1.810s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.dsv'
+[1.811s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.sh'
+[1.811s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/bin'
+[1.811s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/lib/pkgconfig/diffdrive_arduino.pc'
+[1.811s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/lib/python3.10/site-packages'
+[1.812s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/bin'
+[1.812s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.ps1'
+[1.813s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.dsv'
+[1.814s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.sh'
+[1.816s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.bash'
+[1.817s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.zsh'
+[1.819s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/colcon-core/packages/diffdrive_arduino)
+[1.820s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(diffdrive_arduino)
+[1.820s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino' for CMake module files
+[1.820s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino' for CMake config files
+[1.821s] Level 1:colcon.colcon_core.shell:create_environment_hook('diffdrive_arduino', 'cmake_prefix_path')
+[1.821s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.ps1'
+[1.822s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.dsv'
+[1.822s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.sh'
+[1.823s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/lib'
+[1.823s] Level 1:colcon.colcon_core.shell:create_environment_hook('diffdrive_arduino', 'ld_library_path_lib')
+[1.823s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.ps1'
+[1.823s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.dsv'
+[1.824s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.sh'
+[1.824s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/bin'
+[1.824s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/lib/pkgconfig/diffdrive_arduino.pc'
+[1.825s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/lib/python3.10/site-packages'
+[1.825s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/bin'
+[1.825s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.ps1'
+[1.826s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.dsv'
+[1.826s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.sh'
+[1.827s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.bash'
+[1.827s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.zsh'
+[1.828s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/diffdrive_arduino/share/colcon-core/packages/diffdrive_arduino)
+[1.828s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/serial' with build type 'ament_cmake'
+[1.828s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/serial'
+[1.829s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.829s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.845s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial -- -j2 -l2
+[2.103s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial -- -j2 -l2
+[2.106s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial
+[2.127s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(serial)
+[2.127s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial' for CMake module files
+[2.127s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial' for CMake config files
+[2.128s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial
+[2.128s] Level 1:colcon.colcon_core.shell:create_environment_hook('serial', 'cmake_prefix_path')
+[2.129s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/hook/cmake_prefix_path.ps1'
+[2.129s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/hook/cmake_prefix_path.dsv'
+[2.130s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/hook/cmake_prefix_path.sh'
+[2.131s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/lib'
+[2.131s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/bin'
+[2.131s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/lib/pkgconfig/serial.pc'
+[2.131s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/lib/python3.10/site-packages'
+[2.131s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/bin'
+[2.132s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.ps1'
+[2.133s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.dsv'
+[2.133s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.sh'
+[2.134s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.bash'
+[2.134s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.zsh'
+[2.135s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/colcon-core/packages/serial)
+[2.136s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(serial)
+[2.137s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial' for CMake module files
+[2.137s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial' for CMake config files
+[2.137s] Level 1:colcon.colcon_core.shell:create_environment_hook('serial', 'cmake_prefix_path')
+[2.138s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/hook/cmake_prefix_path.ps1'
+[2.138s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/hook/cmake_prefix_path.dsv'
+[2.139s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/hook/cmake_prefix_path.sh'
+[2.140s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/lib'
+[2.140s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/bin'
+[2.140s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/lib/pkgconfig/serial.pc'
+[2.140s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/lib/python3.10/site-packages'
+[2.140s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/bin'
+[2.141s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.ps1'
+[2.141s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.dsv'
+[2.142s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.sh'
+[2.143s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.bash'
+[2.143s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.zsh'
+[2.144s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/colcon-core/packages/serial)
+[2.394s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/bumperbot_bringup': PYTHONPATH=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_bringup build --build-base /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build install --record /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/install.log --single-version-externally-managed install_data
+[2.752s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup' for CMake module files
+[2.752s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup' for CMake config files
+[2.753s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/bumperbot_bringup' returned '0': PYTHONPATH=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_bringup build --build-base /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build install --record /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/install.log --single-version-externally-managed install_data
+[2.754s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib'
+[2.754s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/bin'
+[2.754s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/pkgconfig/bumperbot_bringup.pc'
+[2.755s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages'
+[2.755s] Level 1:colcon.colcon_core.shell:create_environment_hook('bumperbot_bringup', 'pythonpath')
+[2.755s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/hook/pythonpath.ps1'
+[2.756s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/hook/pythonpath.dsv'
+[2.756s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/hook/pythonpath.sh'
+[2.757s] Level 1:colcon.colcon_core.environment:checking '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/bin'
+[2.757s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bumperbot_bringup)
+[2.757s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/package.ps1'
+[2.758s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/package.dsv'
+[2.758s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/package.sh'
+[2.759s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/package.bash'
+[2.759s] INFO:colcon.colcon_core.shell:Creating package script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/package.zsh'
+[2.760s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/colcon-core/packages/bumperbot_bringup)
+[2.761s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.761s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.761s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.761s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.773s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.774s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.774s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.803s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.803s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/local_setup.ps1'
+[2.806s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/_local_setup_util_ps1.py'
+[2.808s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/setup.ps1'
+[2.812s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/local_setup.sh'
+[2.813s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/_local_setup_util_sh.py'
+[2.813s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/setup.sh'
+[2.817s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/local_setup.bash'
+[2.818s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/setup.bash'
+[2.819s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/local_setup.zsh'
+[2.820s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/setup.zsh'

@@ -1,0 +1,1 @@
+/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial/ament_cmake_environment_hooks/local_setup.bash

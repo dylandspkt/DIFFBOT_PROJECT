@@ -1,0 +1,44 @@
+running develop
+Removing /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot-bringup.egg-link (link to .)
+running egg_info
+writing ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/PKG-INFO
+writing dependency_links to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/dependency_links.txt
+writing entry points to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/entry_points.txt
+writing requirements to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/requires.txt
+writing top-level names to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/top_level.txt
+reading manifest file '../../build/bumperbot_bringup/bumperbot_bringup.egg-info/SOURCES.txt'
+writing manifest file '../../build/bumperbot_bringup/bumperbot_bringup.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot_bringup
+copying /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build/lib/bumperbot_bringup/__init__.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot_bringup
+byte-compiling /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot_bringup/__init__.py to __init__.cpython-310.pyc
+running install_data
+copying resource/bumperbot_bringup -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/ament_index/resource_index/packages
+copying package.xml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup
+copying config/mapper_params_online_async.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+copying config/rplidar_c1.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+copying config/twist_mux.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+copying config/joystick.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+copying config/bumperbot_bringup.yaml -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/config
+copying launch/rsp.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+copying launch/joystick.control.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+copying launch/real_robot.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+copying launch/lidar_run.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+copying launch/hardware_interface.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+copying launch/gazebo.sim.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+copying launch/slam.launch.py -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/launch
+copying rviz2/slam_rviz.rviz -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/rviz2
+copying urdf/bumperbot_gazebo.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+copying urdf/robot.urdf.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+copying urdf/inertial_macros.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+copying urdf/ros2_control.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+copying urdf/rover.xacro -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/urdf
+copying world/my_map -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/world
+copying world/slam_map -> /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/share/bumperbot_bringup/world
+running install_egg_info
+Copying ../../build/bumperbot_bringup/bumperbot_bringup.egg-info to /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot_bringup-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/install.log'

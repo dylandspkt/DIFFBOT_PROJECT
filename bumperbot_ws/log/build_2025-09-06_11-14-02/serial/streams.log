@@ -1,0 +1,79 @@
+[0.011s] Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/serial -DCMAKE_INSTALL_PREFIX=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial
+[0.079s] -- The C compiler identification is GNU 11.4.0
+[0.146s] -- The CXX compiler identification is GNU 11.4.0
+[0.154s] -- Detecting C compiler ABI info
+[0.243s] -- Detecting C compiler ABI info - done
+[0.251s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.251s] -- Detecting C compile features
+[0.252s] -- Detecting C compile features - done
+[0.255s] -- Detecting CXX compiler ABI info
+[0.347s] -- Detecting CXX compiler ABI info - done
+[0.356s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.356s] -- Detecting CXX compile features
+[0.357s] -- Detecting CXX compile features - done
+[0.360s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.534s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.639s] -- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[0.649s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+[0.650s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.652s] -- Looking for pthread.h
+[0.738s] -- Looking for pthread.h - found
+[0.739s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.862s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.864s] -- Found Threads: TRUE  
+[0.944s] -- Configuring done
+[0.957s] -- Generating done
+[0.963s] -- Build files have been written to: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial
+[0.967s] Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/serial -DCMAKE_INSTALL_PREFIX=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial
+[0.971s] Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial -- -j2 -l2
+[1.036s] [  7%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[1.054s] [ 14%] [32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o[0m
+[2.032s] [ 21%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o[0m
+[2.794s] [ 28%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o[0m
+[3.480s] [ 35%] [32m[1mLinking CXX static library libserial.a[0m
+[3.570s] [ 35%] Built target serial
+[3.616s] [ 42%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[5.294s] [ 50%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[5.370s] [ 50%] Built target gtest_main
+[5.401s] [ 57%] [32mBuilding CXX object CMakeFiles/serial_example.dir/examples/serial_example.cc.o[0m
+[6.025s] [ 64%] [32m[1mLinking CXX executable serial_example[0m
+[6.262s] [ 64%] Built target serial_example
+[6.936s] [ 71%] [32m[1mLinking CXX static library libgtest.a[0m
+[7.009s] [ 71%] Built target gtest
+[7.035s] [ 78%] [32mBuilding CXX object tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.o[0m
+[7.044s] [ 85%] [32mBuilding CXX object tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.o[0m
+[8.075s] In file included from [01m[K/usr/include/boost/bind.hpp:30[m[K,
+[8.076s]                  from [01m[K/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/serial/tests/unix_serial_tests.cc:23[m[K:
+[8.076s] [01m[K/usr/include/boost/bind.hpp:36:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.[m[K’
+[8.076s]    36 | [01;36m[KBOOST_PRAGMA_MESSAGE[m[K(
+[8.076s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[8.188s] [ 92%] [32m[1mLinking CXX executable serial-test-timer[0m
+[8.341s] [100%] [32m[1mLinking CXX executable serial-test[0m
+[8.362s] [100%] Built target serial-test-timer
+[8.503s] [100%] Built target serial-test
+[8.519s] Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial -- -j2 -l2
+[8.519s] Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial
+[8.528s] -- Install configuration: ""
+[8.529s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/lib/libserial.a
+[8.529s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/include/serial/serial.h
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/include/serial/v8stdint.h
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/environment/library_path.sh
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/environment/library_path.dsv
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/environment/ament_prefix_path.sh
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/environment/ament_prefix_path.dsv
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/environment/path.sh
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/environment/path.dsv
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/local_setup.bash
+[8.530s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/local_setup.sh
+[8.531s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/local_setup.zsh
+[8.531s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/local_setup.dsv
+[8.531s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.dsv
+[8.531s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/ament_index/resource_index/packages/serial
+[8.531s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+[8.531s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+[8.535s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/cmake/serialConfig.cmake
+[8.535s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/cmake/serialConfig-version.cmake
+[8.536s] -- Installing: /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/serial/share/serial/package.xml
+[8.536s] Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/serial

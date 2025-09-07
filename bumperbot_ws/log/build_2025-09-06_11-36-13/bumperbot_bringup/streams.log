@@ -1,0 +1,20 @@
+[1.252s] Invoking command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/bumperbot_bringup': PYTHONPATH=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_bringup build --build-base /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build install --record /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/install.log --single-version-externally-managed install_data
+[1.528s] running egg_info
+[1.529s] writing ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/PKG-INFO
+[1.531s] writing dependency_links to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/dependency_links.txt
+[1.532s] writing entry points to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/entry_points.txt
+[1.532s] writing requirements to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/requires.txt
+[1.532s] writing top-level names to ../../build/bumperbot_bringup/bumperbot_bringup.egg-info/top_level.txt
+[1.534s] reading manifest file '../../build/bumperbot_bringup/bumperbot_bringup.egg-info/SOURCES.txt'
+[1.536s] writing manifest file '../../build/bumperbot_bringup/bumperbot_bringup.egg-info/SOURCES.txt'
+[1.536s] running build
+[1.536s] running build_py
+[1.538s] running install
+[1.539s] running install_lib
+[1.542s] running install_data
+[1.546s] running install_egg_info
+[1.548s] removing '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot_bringup-0.0.0-py3.10.egg-info' (and everything under it)
+[1.548s] Copying ../../build/bumperbot_bringup/bumperbot_bringup.egg-info to /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages/bumperbot_bringup-0.0.0-py3.10.egg-info
+[1.550s] running install_scripts
+[1.583s] writing list of installed files to '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/install.log'
+[1.611s] Invoked command in '/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/src/bumperbot_bringup' returned '0': PYTHONPATH=/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_bringup build --build-base /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/build install --record /home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/build/bumperbot_bringup/install.log --single-version-externally-managed install_data
